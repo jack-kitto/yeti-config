@@ -1,0 +1,40 @@
+stations:
+  - label: Groove Salad
+    kind: stream
+    url: https://ice5.somafm.com/groovesalad-128-mp3
+    description: A nicely chilled plate of ambient/downtempo beats and grooves.
+    imageUrl: https://somafm.com/logos/256/groovesalad256.png
+    favorite: true
+  - label: Fluid
+    kind: stream
+    url: https://ice5.somafm.com/fluid-128-mp3
+    description: Instrumental hiphop, future soul and liquid trap.
+    imageUrl: https://somafm.com/logos/256/fluid256.jpg
+    favorite: true
+  - label: Drone Zone
+    kind: stream
+    url: https://ice5.somafm.com/dronezone-128-mp3
+    description: Atmospheric textures with minimal beats.
+    imageUrl: https://somafm.com/logos/256/dronezone256.png
+    favorite: true
+  - label: Techno.FM
+    kind: stream
+    url: https://stream.techno.fm/radio1.mp3
+    description: Techno.FM radio stream.
+    favorite: true
+  - label: synthwave radio
+    kind: youtube
+    url: https://www.youtube.com/watch?v=4xDzrJKXOOY
+    favorite: true
+  - label: lofi hip hop radio
+    kind: youtube
+    url: https://www.youtube.com/watch?v=X4VbdwhkE10
+    favorite: true
+  - label: Art of Minimal Techno
+    kind: youtube
+    url: https://www.youtube.com/watch?v=UYOb37KRFqk
+    favorite: true
+  - label: Deep Focus Music
+    kind: youtube
+    url: https://www.youtube.com/watch?v=LhMyAYil3N8&list=RDLhMyAYil3N8&start_radio=1
+    favorite: true

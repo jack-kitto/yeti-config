@@ -1,0 +1,1733 @@
+version: 2
+catalog:
+  - id: github-com
+    url: https://github.com/
+    title: Resume
+  - id: github-com-2
+    url: https://github.com/jack-kitto/kanban
+    title: jack-kitto/kanban
+  - id: github-com-3
+    url: https://github.com/jack-kitto
+    title: Jack Kitto
+  - id: github-com-4
+    url: https://github.com/jack-kitto/scconstructionprojects
+    title: jack-kitto/scconstructionprojects
+  - id: github-com-5
+    url: https://github.com/jack-kitto/secretly
+    title: Secretly
+  - id: my-brain-fm
+    url: https://my.brain.fm/player/LpcmC-6QIHPot2sOVGV7B
+    title: brain.fm
+  - id: techno-fm
+    url: https://techno.fm/
+    title: Techno.FM
+  - id: controld-com
+    url: https://controld.com/dashboard/profiles/644310syd38n/custom-rules
+    title: Custom Rules
+  - id: lofimusic-app
+    url: https://lofimusic.app/chillhop
+    title: Chillhop Raccoon Radio
+  - id: jellyfin-kitto-sh
+    url: https://jellyfin.kitto.sh/web/#/home.html
+    title: Jellyfin Media Server
+  - id: www-abc-net-au
+    url: https://www.abc.net.au/triplej/live/triplej
+    title: triple j live player
+  - id: www-svgbackgrounds-com
+    url: https://www.svgbackgrounds.com/set/alternating-geometric-patterns/
+    title: Geometric Patterns
+  - id: fontjoy-com
+    url: https://fontjoy.com/
+    title: Font Pairing Generator
+  - id: loading-io
+    url: https://loading.io/background/m-fluid
+    title: Background Animation Generator
+  - id: spacetypegenerator-com
+    url: https://spacetypegenerator.com/morisawa
+    title: STG Morisawa
+  - id: loading-io-2
+    url: https://loading.io/background/
+    title: Animated SVG Backgrounds
+  - id: gsap-com
+    url: https://gsap.com/showcase/?page=1
+    title: GSAP Showcase
+  - id: brandmark-io
+    url: https://brandmark.io/
+    title: Brandmark Logo Maker
+  - id: spacetypegenerator-com-2
+    url: https://spacetypegenerator.com/flash
+    title: STG _v.flash
+  - id: loading-io-3
+    url: https://loading.io/background/m-interstellar/
+    title: Interstellar Animation Generator
+  - id: haikei-app
+    url: https://haikei.app/generators/
+    title: Generators
+  - id: spacetypegenerator-com-3
+    url: https://spacetypegenerator.com/snap
+    title: STG _v.Snap
+  - id: huemint-com
+    url: https://huemint.com/
+    title: Color Palette AI
+  - id: randygaul-github-io
+    url: https://randygaul.github.io/collision-detection/2019/06/19/Collision-Detection-in-2D-Some-Steps-for-Success.html
+    title: 2D/3D Collision Detection
+  - id: fontjoy-com-2
+    url: https://fontjoy.com/projector/
+    title: Embedding Projector Visualization
+  - id: poolors-com
+    url: https://poolors.com/
+    title: Color Palette Generator
+  - id: colormind-io
+    url: http://colormind.io/
+    title: Colormind Palette Generator
+  - id: carbon-now-sh
+    url: https://carbon.now.sh/?bg=rgba%28171%2C+184%2C+195%2C+1%29&t=seti&wt=none&l=application%2Fx-sh&width=680&ds=true&dsyoff=20px&dsblur=68px&wc=true&wa=true&pv=56px&ph=56px&ln=false&fl=1&fm=Hack&fs=14px&lh=133%25&si=false&es=2x&wm=false&code=%2523%2520Create%2520a%2520new%2520development%2520environment%2520with%2520Team%2520Env%250Ateamenv%2520create%2520--name%2520%2522ProjectX-Dev%2522%2520--config%2520%2522config%252Fdev.json%2522%250A%250A%2523%2520Share%2520the%2520environment%2520with%2520a%2520team%2520member%250Ateamenv%2520share%2520--env%2520%2522ProjectX-Dev%2522%2520--user%2520%2522team_member%2540example.com%2522%250A%250A%2523%2520List%2520all%2520shared%2520environments%250Ateamenv%2520list%2520--shared
+    title: Source Code Images
+  - id: particles-js-org
+    url: https://particles.js.org/samples/index.html#Parallax
+    title: JavaScript Animations
+  - id: www-reactbits-dev
+    url: https://www.reactbits.dev/
+    title: Animated UI Components For React
+  - id: www-dicebear-com
+    url: https://www.dicebear.com/
+    title: Open Source Avatar Library
+  - id: realfavicongenerator-net
+    url: https://realfavicongenerator.net/
+    title: Perfect Favicon Generator
+  - id: www-doppler-com
+    url: https://www.doppler.com/pricing
+    title: Secure Secrets Management
+  - id: linkwarden-app
+    url: https://linkwarden.app/#pricing
+    title: Bookmarks Evolved
+  - id: doc-rust-lang-org
+    url: https://doc.rust-lang.org/book/ch07-02-defining-modules-to-control-scope-and-privacy.html
+    title: Module Privacy Control
+  - id: gcping-com
+    url: https://gcping.com/
+    title: GCPing.com
+  - id: rustlings-cool
+    url: https://rustlings.cool/
+    title: Rustlings
+  - id: console-anthropic-com
+    url: https://console.anthropic.com/settings/keys
+    title: Anthropic Console
+  - id: github-com-6
+    url: https://github.com/michalsnik/aos
+    title: Animate on scroll library
+  - id: kbar-vercel-app
+    url: https://kbar.vercel.app/
+    title: kbar interface
+  - id: dg-docs-ole-dev
+    url: https://dg-docs.ole.dev/advanced/hosting-alternatives/
+    title: Hosting Options
+  - id: platform-openai-com
+    url: https://platform.openai.com/usage/activity
+    title: OpenAI Platform
+  - id: docs-dbdiagram-io
+    url: https://docs.dbdiagram.io/
+    title: Introduction
+  - id: infisical-com
+    url: https://infisical.com/docs/documentation/getting-started/introduction
+    title: What is Infisical?
+  - id: www-worldtimebuddy-com
+    url: https://www.worldtimebuddy.com/?pl=1&lid=2147714,250441&h=2147714&hf=1
+    title: Time Converter
+  - id: www-docuseal-co
+    url: https://www.docuseal.co/
+    title: Document Signing
+  - id: getreuer-info
+    url: https://getreuer.info/posts/keyboards/alt-layouts/stats.html
+    title: Alternative Keyboard Layouts Stats
+  - id: type-fu-com
+    url: https://type-fu.com/app
+    title: "Type Fu: Improve Your Typing Skills"
+  - id: www-keybr-com
+    url: https://www.keybr.com/
+    title: Typing Practice
+  - id: www-hackertype-dev
+    url: https://www.hackertype.dev/
+    title: Test your programming speed
+  - id: fmhy-net
+    url: https://fmhy.net/videopiracyguide
+    title: Movies, TV, Anime
+  - id: donkuri-github-io
+    url: https://donkuri.github.io/learn-japanese/guide/#checklist
+    title: Immersion-Based Japanese Learning
+  - id: gohoneko-neocities-org
+    url: https://gohoneko.neocities.org/learn/kana
+    title: Learn Kana
+  - id: www-wanikani-com
+    url: https://www.wanikani.com/dashboard
+    title: WaniKani Dashboard
+  - id: us-posthog-com
+    url: https://us.posthog.com/project/84600/onboarding/product_analytics?step=install
+    title: Install • Product Analytics • PostHog
+  - id: us-posthog-com-2
+    url: https://us.posthog.com/project/84600
+    title: Homepage
+  - id: ai-kitto-sh
+    url: https://ai.kitto.sh/
+    title: Open WebUI
+  - id: www-arshadmq-com
+    url: https://www.arshadmq.com/work/contact
+    title: ArshadMQ Contact
+  - id: zunedaalim-com
+    url: https://zunedaalim.com/#Services
+    title: Zuned Aalim Portfolio
+  - id: github-com-7
+    url: https://github.com/emmabostian/developer-portfolios
+    title: "emmabostian/developer-portfolios: A list of developer portfolios for your inspiration"
+  - id: cloud-kitto-sh
+    url: https://cloud.kitto.sh/apps/notes/note/1297
+    title: Notes - Nextcloud
+  - id: github-com-8
+    url: https://github.com/jesseduffield/lazydocker
+    title: Lazydocker Management
+  - id: console-hetzner-cloud
+    url: https://console.hetzner.cloud/projects/3235816/servers/51549794/overview
+    title: Carl Hetzner Cloud
+  - id: console-hetzner-cloud-2
+    url: https://console.hetzner.cloud/projects/3235816/firewalls/1542914/rules
+    title: Collin Hetzner Cloud
+  - id: docuseal-kitto-sh
+    url: https://docuseal.kitto.sh/
+    title: Open Source Document Signing
+  - id: cloud-kitto-sh-2
+    url: https://cloud.kitto.sh/apps/dashboard/
+    title: cloud.kitto.sh/
+  - id: coolify-kitto-sh
+    url: https://coolify.kitto.sh/
+    title: Dashboard
+  - id: sanderscp-com-au
+    url: https://sanderscp.com.au/home-renovations/
+    title: Sanders Home Renovations
+  - id: seebusinesssolutions-com-au
+    url: https://seebusinesssolutions.com.au/
+    title: Support for Builders, Trades & Suppliers
+  - id: www-lendlease-com
+    url: https://www.lendlease.com/au/
+    title: Australia Home
+  - id: seebusinesssolutions-com-au-2
+    url: https://seebusinesssolutions.com.au/operations/
+    title: Business Operations Training for Builders
+  - id: console-firebase-google-com
+    url: https://console.firebase.google.com/project/sccp-site/hosting/sites/sccp-site
+    title: Firebase
+  - id: www-southcoastconstruction-co-nz
+    url: https://www.southcoastconstruction.co.nz/
+    title: Southcoast Home
+  - id: edwardsconstructions-com
+    url: https://edwardsconstructions.com/
+    title: South Coast Construction
+  - id: lifehomebuilders-com-au
+    url: https://lifehomebuilders.com.au/south-coast-builders-what-we-do/
+    title: South Coast Builders | Life Home Builders
+  - id: www-inh-com-au
+    url: https://www.inh.com.au/southcoast
+    title: Integrity New Homes South Coast
+  - id: www-southcoastsandandcivil-com-au
+    url: https://www.southcoastsandandcivil.com.au/civil-construction-experts
+    title: Victor Harbor Projects
+  - id: southcoastcontracting-com-au
+    url: https://southcoastcontracting.com.au/
+    title: Civil Construction in South Coast NSW
+  - id: search-google-com
+    url: https://search.google.com/search-console?resource_id=https%3A%2F%2Fscconstructionprojects.com.au%2F
+    title: Overview
+  - id: www-youtube-com
+    url: https://www.youtube.com/channel/UCSJ4gkVC6NrvII8umztf0Ow
+    title: (1332) Lofi Girl - YouTube
+  - id: www-youtube-com-2
+    url: https://www.youtube.com/watch?v=4xDzrJKXOOY
+    title: (1332) synthwave radio 🌌 beats to chill/game to - YouTube
+  - id: www-youtube-com-3
+    url: https://www.youtube.com/watch?v=LhMyAYil3N8&list=RDLhMyAYil3N8&start_radio=1
+    title: (1332) Deep Focus Music | ZEN Mode Flow for Calm Productivity - YouTube
+  - id: yetistart-xyz
+    url: https://yetistart.xyz/home
+    title: Yeti — browser home station
+  - id: welcome-developers-workers-dev
+    url: https://welcome.developers.workers.dev/wrangler-oauth-consent-granted
+    title: Cloudflare Workers
+  - id: yetistart-xyz-2
+    url: https://yetistart.xyz/
+    title: https://yetistart.xyz/
+  - id: www-google-com
+    url: https://www.google.com/search?client=firefox-b-d&q=converterkit
+    title: converterkit - Google Search
+  - id: kit-com
+    url: https://kit.com/pricing
+    title: Flexible Pricing Plans for Every Stage of Your Creator Business
+  - id: hackumvit-com
+    url: https://hackumvit.com/
+    title: Hackumvit
+  - id: dash-cloudflare-com
+    url: https://dash.cloudflare.com/70b8ab7e739a63453d6d086930d1c180/workers/services/view/yeti/production/deployments
+    title: Workers & Pages | Jack.kitto@gmail.com's Account | Cloudflare
+  - id: dash-cloudflare-com-2
+    url: https://dash.cloudflare.com/70b8ab7e739a63453d6d086930d1c180/workers/services/view/yeti/production
+    title: Workers & Pages | Jack.kitto@gmail.com's Account | Cloudflare
+  - id: github-com-9
+    url: https://github.com/jack-kitto/yeti/commit/5c546307d9b30931fa01b04152408738c454a843
+    title: "docs(public-preview): add launch PRD and vertical-slice issues · jack-kitto/yeti@5c54630"
+  - id: yetistart-xyz-3
+    url: https://yetistart.xyz/
+    title: https://yetistart.xyz/
+  - id: x-com
+    url: https://x.com/kxttooo
+    title: Jack Kitto (@kxttooo) / X
+  - id: yeti-brand-guide
+    url: file:///Users/jack/code/quickshell-start/demo/brand-guide.html
+    title: Yeti — brand guide
+  - id: yeti-notch-frame-iteration
+    url: file:///Users/jack/code/quickshell-start/demo/logo-gallery.html
+    title: Yeti — notch frame iteration
+  - id: localhost
+    url: http://localhost:3000/home
+    title: Yeti — browser home station
+  - id: yetistart-xyz-4
+    url: http://yetistart.xyz/home
+    title: Worker exceeded resource limits | yetistart.xyz | Cloudflare
+  - id: be-cms-p1-synxis-com
+    url: https://be-cms-p1.synxis.com/?token=T1RLAQIhcjYOKppkqzwrjjAzIp90tomlVJ3P28Cyjl6P9EQ4lRAUAYNr4Kg2jAja93wROtp9AAFgIqATd2NTiinTIoeeQRFQI3DCwzNrJldLPeuSeULZZ4HQV9kYG9NsWRdSXZb2sJA5XnDLzDWblQfF4Z4n0r2hjQo8BmUjP579j7lLjZ%2FCttJ7yK7OWgKXBZnRVoidx5LBZ%2FbDI7eG8uJT7y1EPpaWlsGocaiTXVfp41nu91PgUierap67LBVom3ZboXZ6EUNyaw6kMvLs%2FGjSZhQe7r%2BY4p6qu6op9fWbi2Ln0bD4VDNVKNwkTVH%2FKmPUi28qJPDWFB34TejiTDYf7KrRSVnfPaEfdGTvs33BJT2rAcQqPP%2BynUyffmHmGZT%2F2bF7SQt2aVPkb3PlfpNNBhbGLlYk5ZqmzaQ6xdNiZfECrU5gbdcXnKz7qTcpNfGCncmXtGeSzJu%2Bd%2B00k4tnI87zeno1IzbtNphI6MEXeS8JHCmZxa1d6VPAUjECAOCkzAhgdoDJzEO13TNSeljneXuQfJIt%2FA**&Username=NEWAPP&HotelId=65384&remoteLogin=1
+    title: Sabre BE Designer
+  - id: dev-azure-com
+    url: https://dev.azure.com/delvdotcom/
+    title: Projects Home
+  - id: outlook-office-com
+    url: https://outlook.office.com/mail/
+    title: Email - Jack Kitto
+  - id: controlcenter-p1-synxis-com
+    url: https://controlcenter-p1.synxis.com/CC/default.aspx
+    title: SynXis Platform
+  - id: teams-microsoft-com
+    url: https://teams.microsoft.com/v2/#/?lm=deeplink&lmsrc=officeWaffle&login_hint_safe=Jack.kitto@delv.com
+    title: Microsoft Teams
+  - id: outlook-office-com-2
+    url: https://outlook.office.com/mail/inbox/id/AAMkADJmMjUxMzlmLTI3ZWUtNDE5Ny05NWFhLTU2NWM1ODhjYWM2NwBGAAAAAABfZshybKmSTbN1G%2FEunkGJBwA%2FbseOUVCJR5pE1SeeWKB3AAAAAAEMAAA%2FbseOUVCJR5pE1SeeWKB3AAO1pxmXAAA%3D
+    title: Inbox - Jack kitto - Outlook
+  - id: console-cloud-google-com
+    url: https://console.cloud.google.com/run/detail/australia-southeast1/api/observability/errors?project=loyalty-platform-staging-9f0ad
+    title: Errors – api – Cloud Run – Loyalty Platform St… – Google Cloud console
+  - id: github-com-10
+    url: https://github.com/jack-kitto/yeti
+    title: "jack-kitto/yeti: Browser-based developer home station — spatial shell, edge link clusters, and a calm focus canvas."
+  - id: github-com-11
+    url: https://github.com/delvdotcom/loyalty-platform/pull/713
+    title: "fix(mobile): LN-000 fix richtext display and packagecodes endpoint LN-000 Done by Toomyle3 · Pull Request #713 · delvdotcom/loyalty-platform"
+  - id: www-google-com-2
+    url: https://www.google.com/search?q=source+of+sale+field+oracle+hospitality+ohip&client=firefox-b-d&hs=N6NV&sca_esv=511197f6f74b4753&sxsrf=ANbL-n4w6P0p61wnVjNP6YwywJr5B667iw%3A1781140929685&ei=wQ0qauq0KZKaseMPha_RmAY&biw=1294&bih=934&ved=0ahUKEwiqmaKDg_6UAxUSTWwGHYVXFGMQ4dUDCBA&uact=5&oq=source+of+sale+field+oracle+hospitality+ohip&gs_lp=Egxnd3Mtd2l6LXNlcnAiLHNvdXJjZSBvZiBzYWxlIGZpZWxkIG9yYWNsZSBob3NwaXRhbGl0eSBvaGlwMgUQIRigATIFECEYnwVIgS9QjANY8StwAHgAkAEAmAHxAqABnxuqAQgzLjEzLjQuMbgBA8gBAPgBAZgCFaAC_hvCAgsQABiABBiiBBiwA8ICCxAAGIkFGKIEGLADwgIIEAAY7wUYsAPCAgQQIRgVmAMAiAYBkAYDkgcIMy4xMy40LjGgB5NPsgcIMy4xMy40LjG4B_4bwgcGMC4xNS42yAcrgAgB&sclient=gws-wiz-serp
+    title: source of sale field oracle hospitality ohip - Google Search
+  - id: niallcblogs-blogspot-com
+    url: https://niallcblogs.blogspot.com/2021/01/822-oic-and-oracle-hospitality-ohip.html
+    title: "iPaaS@ORACLE.CLOUD: #822 - OIC and Oracle Hospitality (OHIP)"
+  - id: github-com-12
+    url: https://github.com/delvdotcom/loyalty-platform-credentials/blob/main/doma/opera-cloud-uat.md
+    title: loyalty-platform-credentials/doma/opera-cloud-uat.md at main · delvdotcom/loyalty-platform-credentials
+  - id: idcs-6c3429f587154e8d93fcc61303c9faa4-identity-o
+    url: https://idcs-6c3429f587154e8d93fcc61303c9faa4.identity.oraclecloud.com/ui/v1/pwdmustchange
+    title: Cloud Sign In
+  - id: console-firebase-google-com-2
+    url: https://console.firebase.google.com/u/0/project/loyalty-platform-staging-9f0ad/storage/extensions
+    title: Loyalty Platform Staging – Storage – Extensions – Firebase console
+  - id: firebase-google-com
+    url: https://firebase.google.com/docs/test-lab/android/robo-scripts-reference?authuser=0
+    title: Robo scripts reference guide  |  Firebase Test Lab
+  - id: firebase-google-com-2
+    url: https://firebase.google.com/
+    title: Firebase | Google's Mobile and Web App Development Platform
+  - id: thenodapp-youtrack-cloud
+    url: https://thenodapp.youtrack.cloud/agiles/154-23/current
+    title: LN Development – YouTrack Agile Board
+  - id: github-com-13
+    url: https://github.com/delvdotcom/loyalty-platform/actions
+    title: Workflow runs · delvdotcom/loyalty-platform
+  - id: console-cloud-google-com-2
+    url: https://console.cloud.google.com/logs/query;query=%2528resource.type%3D%22cloud_function%22%20resource.labels.function_name%3D%2528%22nod_api%22%2529%20resource.labels.region%3D%22us-central1%22%2529%20OR%20%2528resource.type%3D%22cloud_run_revision%22%20resource.labels.service_name%3D%2528%22nod-api%22%2529%20resource.labels.location%3D%22us-central1%22%2529;duration=PT1H?authuser=0&project=delv-nod&hl=en
+    title: The Nod Staging Logs
+  - id: console-firebase-google-com-3
+    url: https://console.firebase.google.com/u/1/project/delv-nod/functions
+    title: Functions
+  - id: console-firebase-google-com-4
+    url: https://console.firebase.google.com/u/0/project/delv-nod/firestore/databases/-default-/data/~2FUsers~2FPPdGswDyrMdzfrJqf8yuPiHAZvg1
+    title: The Nod Staging – Cloud Firestore – Data – Firebase console
+  - id: console-firebase-google-com-5
+    url: https://console.firebase.google.com/u/0/project/the-nod-app/authentication/users
+    title: The Nod App – Authentication with Identity Platform – Users – Firebase console
+  - id: console-cloud-google-com-3
+    url: https://console.cloud.google.com/logs/query;query=%2528resource.type%3D%22cloud_function%22%20resource.labels.function_name%3D%2528%22ssrthenodapp%22%2529%20resource.labels.region%3D%22us-central1%22%2529%20OR%20%2528resource.type%3D%22cloud_run_revision%22%20resource.labels.service_name%3D%2528%22ssrthenodapp%22%2529%20resource.labels.location%3D%22us-central1%22%2529;cursorTimestamp=2024-04-01T22:59:54.195057Z;duration=PT1H?authuser=0&project=the-nod-app&hl=en
+    title: Nod App Logs
+  - id: console-firebase-google-com-6
+    url: https://console.firebase.google.com/u/0/project/the-nod-app/firestore/databases/-default-/data/~2FUsers~2FpIpzXK2EfTholbRcIbJcyeF4t632
+    title: The Nod App – Cloud Firestore – Data – Firebase console
+  - id: console-firebase-google-com-7
+    url: https://console.firebase.google.com/u/0/project/the-nod-app/authentication/users
+    title: Errors
+  - id: console-cloud-google-com-4
+    url: https://console.cloud.google.com/logs/query;query=%2528resource.type%3D%22cloud_function%22%20resource.labels.function_name%3D%2528%22nod_api%22%2529%20resource.labels.region%3D%22us-central1%22%2529%20OR%20%2528resource.type%3D%22cloud_run_revision%22%20resource.labels.service_name%3D%2528%22nod-api%22%2529%20resource.labels.location%3D%22us-central1%22%2529;cursorTimestamp=2024-04-01T22:43:21.508724325Z;duration=PT1H?authuser=0&project=the-nod-app&hl=en
+    title: Nod App Logs
+  - id: console-firebase-google-com-8
+    url: https://console.firebase.google.com/u/0/project/the-nod-app/firestore/databases/-default-/data/~2FBusinesses~2FpUv1A0UPvyKkfv2-ikOHg
+    title: The Nod App – Cloud Firestore – Data – Firebase console
+  - id: console-cloud-google-com-5
+    url: https://console.cloud.google.com/iam-admin/iam?authuser=0&hl=en&project=the-nod-app
+    title: IAM – IAM & Admin – The Nod App – Google Cloud console
+  - id: console-firebase-google-com-9
+    url: https://console.firebase.google.com/u/1/project/the-nod-app/functions
+    title: Functions
+  - id: console-cloud-google-com-6
+    url: https://console.cloud.google.com/logs/query;query=%2528resource.type%3D%22cloud_function%22%20resource.labels.function_name%3D%2528%22nod_knows%22%2529%20resource.labels.region%3D%22us-central1%22%2529%20OR%20%2528resource.type%3D%22cloud_run_revision%22%20resource.labels.service_name%3D%2528%22nod-knows%22%2529%20resource.labels.location%3D%22us-central1%22%2529;duration=PT1H?authuser=0&project=the-nod-app&hl=en
+    title: Logs Explorer – Logging – The Nod App – Google Cloud console
+  - id: console-firebase-google-com-10
+    url: https://console.firebase.google.com/u/0/project/delv-nod-development/firestore/databases/-default-/data/~2FBusinesses~2F57da4116-6d33-419f-805e-33fca475ffdb
+    title: The Nod Development – Cloud Firestore – Data – Firebase console
+  - id: console-firebase-google-com-11
+    url: https://console.firebase.google.com/u/0/project/delv-nod-development/firestore/databases/-default-/data/~2FTeams~2FjCIT8p2Nn3q1hbCvazhBk
+    title: The Nod Development – Cloud Firestore – Data – Firebase console
+  - id: console-firebase-google-com-12
+    url: https://console.firebase.google.com/u/0/project/delv-nod-development/firestore/databases/-default-/data/~2FBusinesses~2F25TQU305hswd6Cd8XXrai~2FJoinRequests~2FmCA0sZgCLai_2M29EOLxw
+    title: Firebase console
+  - id: console-cloud-google-com-7
+    url: https://console.cloud.google.com/run?authuser=0&hl=en&project=delv-nod-development
+    title: Cloud Run Services
+  - id: console-firebase-google-com-13
+    url: https://console.firebase.google.com/u/0/project/delv-nod-development/firestore/databases/-default-/data/~2FTeams~2FjCIT8p2Nn3q1hbCvazhBk
+    title: The Nod Development – Cloud Firestore – Data – Firebase console
+  - id: github-com-14
+    url: https://github.com/delvdotcom/loyalty-platform/pull/544
+    title: "fix(admin): LN-847 make categories and guides positionable #LN-847 Done"
+  - id: github-com-15
+    url: https://github.com/delvdotcom/loyalty-platform/pull/122/files
+    title: Get Multiple Users
+  - id: console-firebase-google-com-14
+    url: https://console.firebase.google.com/u/0/project/loyalty-platform-dev-a78e5/firestore/databases/-default-/data
+    title: loyalty-platform-dev Firestore Data
+  - id: playwright-dev
+    url: https://playwright.dev/docs/intro
+    title: Installation | Playwright
+  - id: github-com-16
+    url: https://github.com/delvdotcom/loyalty-platform/pull/122
+    title: Loyalty Platform Pull Request 122
+  - id: nod-api-5if3oer4sq-uc-a-run-app
+    url: https://nod-api-5if3oer4sq-uc.a.run.app/panel?apiKey=3ec440da374ac4721862deebd2facf265552d1f87834e036b3b251f32be3a5b7e0960a6fdea68dabccc50a020cc8170b387e1bc97e1246328ff96c005ae55a39
+    title: Production tRPC.panel()
+  - id: console-firebase-google-com-15
+    url: https://console.firebase.google.com/u/0/project/delv-nod/firestore/data/~2FBusinesses~2F--FIKO0SbwAvifT-0YWuX
+    title: Nod Staging Cloud Firestore
+  - id: console-cron-job-org
+    url: https://console.cron-job.org/jobs/folders/37868/5220688
+    title: cron-job.org Console
+  - id: console-firebase-google-com-16
+    url: https://console.firebase.google.com/u/0/project/delv-nod/firestore/data/~2FBusinesses~2F--FIKO0SbwAvifT-0YWuX
+    title: Nod Staging Cloud Firestore
+  - id: console-cron-job-org-2
+    url: https://console.cron-job.org/jobs/folders/37868/create
+    title: cron-job.org Console
+  - id: console-firebase-google-com-17
+    url: https://console.firebase.google.com/u/0/project/loyalty-platform-429dd/firestore
+    title: Loyalty Platform – Cloud Firestore
+  - id: cloud-redis-io
+    url: https://cloud.redis.io/#/add-subscription/free
+    title: Redis Cloud Console
+  - id: github-com-17
+    url: https://github.com/thenodapp/nod-mono/actions/runs/9704703557/job/26785428903
+    title: nod · thenodapp/nod-mono@56edd90
+  - id: github-com-18
+    url: https://github.com/thenodapp/nod-mono-ts
+    title: nod-mono-ts
+  - id: github-com-19
+    url: https://github.com/thenodapp/Wiki/blob/wikiMaster/Documentation/Testing/Test%20Cases.md
+    title: Wiki/Documentation/Testing/Test Cases.md at wikiMaster · thenodapp/Wiki
+  - id: github-com-20
+    url: https://github.com/thenodapp/nod-mono
+    title: thenodapp/nod-mono
+  - id: zod-playground-vercel-app
+    url: https://zod-playground.vercel.app/
+    title: Zod Playground
+  - id: www-abc-net-au-2
+    url: https://www.abc.net.au/triplej/live/triplej
+    title: triple j live player
+  - id: techno-fm-2
+    url: https://techno.fm/
+    title: Techno.FM
+  - id: lofimusic-app-2
+    url: https://lofimusic.app/chillhop-relax
+    title: Chillhop Relaxing Raccoon Radio
+  - id: onyxmobile-youtrack-cloud
+    url: https://onyxmobile.youtrack.cloud/articles/ONYX-A-3/Sprints?edit=true
+    title: Sprints | Knowledge Base
+  - id: console-firebase-google-com-18
+    url: https://console.firebase.google.com/u/0/project/encryptsim/firestore/databases/-default-/data/~2Fcoupons~2FxW3157m9t9FysznB4SKk
+    title: encryptsim - Database - Data - Firebase console
+  - id: console-cloud-google-com-8
+    url: https://console.cloud.google.com/run/detail/asia-east1/api/metrics?authuser=0&hl=en-US&inv=1&invt=Ab5f9w&project=encrypsim-dev
+    title: Cloud Run Overview
+  - id: console-cloud-google-com-9
+    url: https://console.cloud.google.com/welcome?hl=en&inv=1&invt=Ab321Q&project=esim-a3042
+    title: eSIM Management
+  - id: github-com-21
+    url: https://github.com/orgs/encryptSIM/projects/1/views/2
+    title: Status Board - Esim Development
+  - id: github-com-22
+    url: https://github.com/encryptSIM/backend
+    title: encryptSIM Backend
+  - id: github-com-23
+    url: https://github.com/encryptSIM/mobile-app
+    title: encryptSIM Mobile App
+  - id: app-encryptsim-com
+    url: https://app.encryptsim.com/wp-admin/admin.php?page=airalo-settings
+    title: Airalo Plugin Settings
+  - id: onyxmobile-youtrack-cloud-2
+    url: https://onyxmobile.youtrack.cloud/agiles/194-3/current
+    title: Sprint 1 – Scrum Board
+  - id: onyxmobile-youtrack-cloud-3
+    url: https://onyxmobile.youtrack.cloud/articles/ONYX-A-3/Sprints
+    title: onyxmobile.youtrack.cloud/articles/ONYX-A-3/Sprints
+  - id: onyxmobile-io
+    url: https://onyxmobile.io/
+    title: Welcome to Onyx
+  - id: console-cloud-google-com-10
+    url: https://console.cloud.google.com/logs/query;query=%2528resource.type%3D%22cloud_function%22%20resource.labels.function_name%3D%2528%22api%22%2529%20resource.labels.region%3D%22asia-east1%22%2529%20OR%20%2528resource.type%3D%22cloud_run_revision%22%20resource.labels.service_name%3D%2528%22api%22%2529%20resource.labels.location%3D%22asia-east1%22%2529;cursorTimestamp=2025-07-31T03:04:56.562988Z;duration=PT1H?authuser=0&project=encrypsim-dev&hl=en-US&inv=1&invt=Ab4MQw
+    title: encrypsim-dev Logs
+  - id: app-infisical-com
+    url: https://app.infisical.com/projects/0b2fb8f8-ccc7-44b0-9c79-ed3a5d019a7e/access-management?selectedTab=members
+    title: Project Members
+  - id: console-firebase-google-com-19
+    url: https://console.firebase.google.com/project/encrypsim-dev/overview
+    title: encrypsim-dev - Overview
+  - id: www-mockaroo-com
+    url: https://www.mockaroo.com/schemas/697275
+    title: Package Generator
+  - id: app-partners-airalo-com
+    url: https://app.partners.airalo.com/sign-in
+    title: Sign in to Airalo Partner Platform
+  - id: partners-doc-airalo-com
+    url: https://partners-doc.airalo.com/#d775be27-4c08-45d1-9faa-8ec2c4f97bf5
+    title: Airalo Partner API Documentation
+  - id: console-cloud-google-com-11
+    url: https://console.cloud.google.com/monitoring/dashboards/builder/100f6ee5-9878-41fc-94f1-f112f5b82eac;duration=PT1H?authuser=0&hl=en-US&inv=1&invt=Ab4MQw&project=encrypsim-dev&pageState=(%22eventTypes%22:(%22selected%22:%5B%22CLOUD_ALERTING_ALERT%22%5D))
+    title: Resource Monitoring
+  - id: www-google-com-3
+    url: https://www.google.com/webhp?hl=en&sa=X&ved=0ahUKEwj4w-n11OeUAxXZlFYBHTrrElAQPAgI
+    title: Google
+  - id: firebase-google-com-3
+    url: https://firebase.google.com/
+    title: Firebase | Google's Mobile and Web App Development Platform
+  - id: console-firebase-google-com-20
+    url: https://console.firebase.google.com/u/0/?pli=1
+    title: Firebase console
+  - id: console-firebase-google-com-21
+    url: https://console.firebase.google.com/u/1/project/encrypsim-dev/usage
+    title: encrypsim-dev - Usage and billing - Overview - Firebase console
+  - id: console-cloud-google-com-12
+    url: https://console.cloud.google.com/billing/011D8D-D13105-922AFA/manage?authuser=1&hl=en-US
+    title: Jacks Bill…g Account – Account management – Billing – Google Cloud console
+  - id: console-cloud-google-com-13
+    url: https://console.cloud.google.com/billing/01849E-AAA4A8-685495/manage?authuser=1&organizationId=0
+    title: encryptsim – Account management – Billing – Google Cloud console
+  - id: console-cloud-google-com-14
+    url: https://console.cloud.google.com/iam-admin/iam?authuser=1&orgonly=true&project=encryptsim&supportedpurview=organizationId,folder,project
+    title: IAM – IAM & Admin – encryptsim – Google Cloud console
+  - id: github-com-24
+    url: https://github.com/Evolutioned-Organisation/AIMbient
+    title: Evolutioned Organisation
+  - id: github-com-25
+    url: https://github.com/orgs/Evolutioned-Organisation/projects/4/views/7
+    title: Tasks · AImbient
+  - id: portal-azure-com
+    url: https://portal.azure.com/#@evolutioned.com.au/resource/subscriptions/b992efc8-f5fc-458d-aa26-188741692888/resourceGroups/aimbient-rg-canary/providers/Microsoft.App/managedEnvironments/aimby-canary/containerAppEnvironment
+    title: aimby-canary - Microsoft Azure
+  - id: github-com-26
+    url: https://github.com/open-webui/pipelines/blob/main/examples/pipelines/providers/ollama_pipeline.py
+    title: Ollama Pipeline
+  - id: github-com-27
+    url: https://github.com/Evolutioned-Organisation/AIMbient/wiki
+    title: AIMbient Wiki
+  - id: portal-azure-com-2
+    url: https://portal.azure.com/#@evolutioned.com.au/resource/subscriptions/b992efc8-f5fc-458d-aa26-188741692888/resourceGroups/aimbient-rg-canary/providers/Microsoft.App/managedEnvironments/aimby-canary/containerAppEnvironment
+    title: My Dashboard - Azure
+  - id: devs-aimby-ai
+    url: https://devs.aimby.ai/
+    title: Hello from Developer
+  - id: console-neo4j-io
+    url: https://console.neo4j.io/?mpid=%24device%3A192a81669351cd-0aa3868bb78204-1f525636-1fa400-192a81669351cd&mpp=4bfb2414ab973c741b6f067bf06d5575&product=aura-db&tenant=db3a4d18-183d-4086-8213-6c16973b3850
+    title: Neo4j Aura
+  - id: github-com-28
+    url: https://github.com/Evolutioned-Organisation/AIMbient
+    title: AIMbient
+  - id: github-com-29
+    url: https://github.com/Evolutioned-Organisation/aimby-workflows
+    title: aimby-workflows
+  - id: ai-azure-com
+    url: https://ai.azure.com/resource/playground?wsid=/subscriptions/b992efc8-f5fc-458d-aa26-188741692888/resourceGroups/Project_AIMBience/providers/Microsoft.CognitiveServices/accounts/aimbience-sk&tid=ee1582f3-d622-46d3-8964-d7cd96c631f6
+    title: Azure AI Studio
+  - id: github-com-30
+    url: https://github.com/Evolutioned-Organisation/aimby_sdk
+    title: Aimby SDK
+  - id: github-com-31
+    url: https://github.com/Evolutioned-Organisation/aimby-dev-docs
+    title: AIMBY Developer Documentation
+  - id: github-com-32
+    url: https://github.com/orgs/Evolutioned-Organisation/projects/4/views/10
+    title: Features · AImbient
+  - id: app-openwebui-kindtree-5ff5d927-australiaeast-az
+    url: https://app-openwebui.kindtree-5ff5d927.australiaeast.azurecontainerapps.io/
+    title: AImbient - Beta
+  - id: portal-azure-com-3
+    url: https://portal.azure.com/#@evolutioned.com.au/resource/subscriptions/b992efc8-f5fc-458d-aa26-188741692888/resourceGroups/aimbient-rg-canary/providers/Microsoft.App/containerApps/app-openwebui/containerapp
+    title: app-openwebui - Microsoft Azure
+  - id: app-openwebui-agreeabletree-f47bd09d-australiaea
+    url: https://app-openwebui.agreeabletree-f47bd09d.australiaeast.azurecontainerapps.io/
+    title: AImbient - Canary
+  - id: app-pipelines-agreeabletree-f47bd09d-australiaea
+    url: https://app-pipelines.agreeabletree-f47bd09d.australiaeast.azurecontainerapps.io/docs
+    title: Pipelines Docs
+  - id: aimby-api-agreeabletree-f47bd09d-australiaeast-a
+    url: https://aimby-api.agreeabletree-f47bd09d.australiaeast.azurecontainerapps.io/docs#/default/get_workflows_workflows_get
+    title: Aimby API Docs
+  - id: portal-azure-com-4
+    url: https://portal.azure.com/#@evolutioned.com.au/resource/subscriptions/b992efc8-f5fc-458d-aa26-188741692888/resourceGroups/aimbient-rg-canary/overview
+    title: aimbient-rg-canary - Microsoft Azure
+  - id: portal-azure-com-5
+    url: https://portal.azure.com/#@evolutioned.com.au/resource/subscriptions/b992efc8-f5fc-458d-aa26-188741692888/resourceGroups/aimbient-rg-canary/providers/Microsoft.App/containerApps/app-pipelines/containerapp
+    title: app-pipelines - Microsoft Azure
+  - id: portal-azure-com-6
+    url: https://portal.azure.com/#@evolutioned.com.au/resource/subscriptions/b992efc8-f5fc-458d-aa26-188741692888/resourceGroups/aimbient-rg-canary/providers/Microsoft.App/containerApps/aimby-api/containerapp
+    title: aimby-api - Microsoft Azure
+  - id: app-infisical-com-2
+    url: https://app.infisical.com/org/66bff004-0204-4e76-ae4a-19f9f137051f/overview
+    title: Project Members
+  - id: github-com-33
+    url: https://github.com/open-webui/open-webui?tab=readme-ov-file#how-to-install-
+    title: Open WebUI
+  - id: docs-openwebui-com
+    url: https://docs.openwebui.com/troubleshooting/
+    title: Open WebUI
+  - id: discord-com
+    url: https://discord.com/
+    title: Discord
+  - id: github-com-34
+    url: https://github.com/
+    title: GitHub
+  - id: notion-com
+    url: https://notion.com/
+    title: Notion
+workspaces:
+  - id: home
+    name: Home
+    theme:
+      palette:
+        background: "#1a1d24"
+        surface: "#252a33"
+        text: "#e8e6e3"
+        accent: "#7eb8da"
+      backgroundUrl: https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1920
+      borderRadius: 20
+      widgets:
+        clock:
+          zone: upper-center
+          order: 0
+          text: "#f4f2ef"
+          textMuted: "#b8b4ae"
+          textShadow: 0 2px 12px rgba(0, 0, 0, 0.55)
+        welcome:
+          zone: center
+          order: 0
+          text: "#ffffff"
+          textMuted: "#c5c2bc"
+          textShadow: 0 2px 20px rgba(0, 0, 0, 0.6)
+        quote:
+          zone: center
+          order: 1
+          text: "#e8e6e3"
+          textMuted: "#a8a49c"
+          textShadow: 0 2px 16px rgba(0, 0, 0, 0.5)
+        nowPlaying:
+          zone: bottom-center
+          order: 0
+          text: "#f0eeeb"
+          textMuted: "#b0aca4"
+          textShadow: 0 1px 10px rgba(0, 0, 0, 0.55)
+        pomodoro:
+          zone: center
+          order: 0
+          text: "#ffffff"
+          textMuted: "#b8b4ae"
+          textShadow: 0 2px 18px rgba(0, 0, 0, 0.55)
+        focusTasks:
+          zone: lower-right
+          order: 0
+          text: "#f0eeeb"
+          textMuted: "#a8a49c"
+          textShadow: 0 1px 12px rgba(0, 0, 0, 0.5)
+      appliedPresetId: personal
+      appliedThemePresetId: personal
+      appliedLayoutPresetId: default
+    placements:
+      edgeGroups:
+        left:
+          - id: essentials
+            name: Essentials
+            icon: ⭐
+            linkIds:
+              - {}
+              - {}
+              - {}
+          - id: github
+            name: Github
+            order: a0
+            linkIds:
+              - id: github-com
+                order: a0
+              - id: github-com-2
+                order: a1
+              - id: github-com-3
+                order: a2
+              - id: github-com-4
+                order: a3
+              - id: github-com-5
+                order: a4
+          - id: music
+            name: Music
+            order: a1
+            linkIds:
+              - id: my-brain-fm
+                order: a0
+              - id: techno-fm
+                order: a1
+              - id: controld-com
+                order: a2
+              - id: lofimusic-app
+                order: a3
+              - id: jellyfin-kitto-sh
+                order: a4
+              - id: www-abc-net-au
+                order: a5
+          - id: resources
+            name: Resources
+            order: a2
+            linkIds:
+              - id: www-svgbackgrounds-com
+                order: a0
+              - id: fontjoy-com
+                order: a1
+              - id: loading-io
+                order: a2
+              - id: spacetypegenerator-com
+                order: a3
+              - id: loading-io-2
+                order: a4
+              - id: gsap-com
+                order: a5
+              - id: brandmark-io
+                order: a6
+              - id: spacetypegenerator-com-2
+                order: a7
+              - id: loading-io-3
+                order: a8
+              - id: haikei-app
+                order: a9
+              - id: spacetypegenerator-com-3
+                order: aA
+              - id: huemint-com
+                order: aB
+              - id: randygaul-github-io
+                order: aC
+              - id: fontjoy-com-2
+                order: aD
+              - id: poolors-com
+                order: aE
+              - id: colormind-io
+                order: aF
+              - id: carbon-now-sh
+                order: aG
+              - id: particles-js-org
+                order: aH
+              - id: www-reactbits-dev
+                order: aI
+              - id: www-dicebear-com
+                order: aJ
+              - id: realfavicongenerator-net
+                order: aK
+              - id: www-doppler-com
+                order: aL
+              - id: linkwarden-app
+                order: aM
+              - id: doc-rust-lang-org
+                order: aN
+              - id: gcping-com
+                order: aO
+              - id: rustlings-cool
+                order: aP
+              - id: console-anthropic-com
+                order: aQ
+              - id: github-com-6
+                order: aR
+              - id: kbar-vercel-app
+                order: aS
+              - id: dg-docs-ole-dev
+                order: aT
+              - id: platform-openai-com
+                order: aU
+              - id: docs-dbdiagram-io
+                order: aV
+              - id: infisical-com
+                order: aW
+              - id: www-worldtimebuddy-com
+                order: aX
+              - id: www-docuseal-co
+                order: aY
+              - id: getreuer-info
+                order: aZ
+              - id: type-fu-com
+                order: aa
+              - id: www-keybr-com
+                order: ab
+              - id: www-hackertype-dev
+                order: ac
+              - id: fmhy-net
+                order: ad
+              - id: donkuri-github-io
+                order: ae
+              - id: gohoneko-neocities-org
+                order: af
+              - id: www-wanikani-com
+                order: ag
+          - id: kitto-sh
+            name: kitto.sh
+            order: a3
+            linkIds:
+              - id: us-posthog-com
+                order: a0
+              - id: us-posthog-com-2
+                order: a1
+              - id: ai-kitto-sh
+                order: a2
+              - id: www-arshadmq-com
+                order: a3
+              - id: zunedaalim-com
+                order: a4
+              - id: github-com-7
+                order: a5
+              - id: cloud-kitto-sh
+                order: a6
+              - id: github-com-8
+                order: a7
+              - id: console-hetzner-cloud
+                order: a8
+              - id: console-hetzner-cloud-2
+                order: a9
+              - id: docuseal-kitto-sh
+                order: aA
+              - id: cloud-kitto-sh-2
+                order: aB
+              - id: coolify-kitto-sh
+                order: aC
+          - id: sccp
+            name: sccp
+            order: a4
+            linkIds:
+              - id: sanderscp-com-au
+                order: a0
+              - id: seebusinesssolutions-com-au
+                order: a1
+              - id: www-lendlease-com
+                order: a2
+              - id: seebusinesssolutions-com-au-2
+                order: a3
+              - id: console-firebase-google-com
+                order: a4
+              - id: www-southcoastconstruction-co-nz
+                order: a5
+              - id: edwardsconstructions-com
+                order: a6
+              - id: lifehomebuilders-com-au
+                order: a7
+              - id: www-inh-com-au
+                order: a8
+              - id: www-southcoastsandandcivil-com-au
+                order: a9
+              - id: southcoastcontracting-com-au
+                order: aA
+              - id: search-google-com
+                order: aB
+          - id: zen-tabs
+            name: Zen tabs
+            icon: 🧘
+            order: a5
+            linkIds:
+              - id: www-youtube-com
+                order: a0
+              - id: www-youtube-com-2
+                order: a1
+              - id: www-youtube-com-3
+                order: a2
+              - id: yetistart-xyz
+                order: a3
+              - id: welcome-developers-workers-dev
+                order: a4
+              - id: yetistart-xyz-2
+                order: a5
+              - id: www-google-com
+                order: a6
+              - id: kit-com
+                order: a7
+              - id: hackumvit-com
+                order: a8
+              - id: dash-cloudflare-com
+                order: a9
+              - id: dash-cloudflare-com-2
+                order: aA
+              - id: github-com-9
+                order: aB
+              - id: yetistart-xyz-3
+                order: aC
+              - id: x-com
+                order: aD
+              - id: yeti-brand-guide
+                order: aE
+              - id: yeti-notch-frame-iteration
+                order: aF
+              - id: localhost
+                order: aG
+              - id: yetistart-xyz-4
+                order: aH
+        top: []
+        bottom: []
+    internalTools:
+      pomodoro:
+        mode: pomodoro
+        splitId: classic
+        phase: work
+        running: false
+        endsAt: null
+        chimeEnabled: false
+        activeTaskId: null
+        completedWorkSessions: 0
+        countdownMinutes: null
+      tasks: []
+      customFocusSplit: null
+    canvasWidgets:
+      clock: true
+      welcome: true
+      quote: true
+      nowPlaying: true
+      pomodoro: true
+      focusTasks: true
+  - id: delv
+    name: Delv
+    theme:
+      palette:
+        background: "#f5f0e8"
+        surface: "#fffdf9"
+        text: "#2c2419"
+        accent: "#c17f59"
+      backgroundUrl: https://images.unsplash.com/photo-1497215728101-856f1ea4214f?w=1920
+      borderRadius: 20
+      widgets:
+        clock:
+          zone: upper-center
+          order: 0
+          text: "#1f1a14"
+          textMuted: "#5c4f42"
+          textShadow: 0 1px 10px rgba(255, 252, 245, 0.75)
+        welcome:
+          zone: center
+          order: 0
+          text: "#2c2419"
+          textMuted: "#6b5d4d"
+          textShadow: 0 2px 16px rgba(255, 252, 245, 0.65)
+        quote:
+          zone: center
+          order: 1
+          text: "#3d3428"
+          textMuted: "#7a6b58"
+          textShadow: 0 1px 12px rgba(255, 252, 245, 0.6)
+        nowPlaying:
+          zone: bottom-center
+          order: 0
+          text: "#2c2419"
+          textMuted: "#6b5d4d"
+          textShadow: 0 1px 8px rgba(255, 252, 245, 0.7)
+        pomodoro:
+          zone: center
+          order: 0
+          text: "#2c2419"
+          textMuted: "#6b5d4d"
+          textShadow: 0 2px 14px rgba(255, 252, 245, 0.6)
+        focusTasks:
+          zone: lower-right
+          order: 0
+          text: "#2c2419"
+          textMuted: "#6b5d4d"
+          textShadow: 0 1px 10px rgba(255, 252, 245, 0.65)
+      appliedPresetId: work
+      appliedThemePresetId: work
+      appliedLayoutPresetId: default
+    placements:
+      edgeGroups:
+        left:
+          - id: sabre-be-designer
+            name: Sabre BE Designer
+            order: a0
+            linkIds:
+              - id: be-cms-p1-synxis-com
+                order: a0
+          - id: projects-home
+            name: Projects Home
+            order: a1
+            linkIds:
+              - id: dev-azure-com
+                order: a0
+          - id: email-jack-kitto
+            name: Email - Jack Kitto
+            order: a2
+            linkIds:
+              - id: outlook-office-com
+                order: a0
+          - id: synxis-platform
+            name: SynXis Platform
+            order: a3
+            linkIds:
+              - id: controlcenter-p1-synxis-com
+                order: a0
+          - id: microsoft-teams
+            name: Microsoft Teams
+            order: a4
+            linkIds:
+              - id: teams-microsoft-com
+                order: a0
+          - id: zen-tabs
+            name: Zen tabs
+            icon: 🧘
+            order: a5
+            linkIds:
+              - id: outlook-office-com-2
+                order: a0
+              - id: console-cloud-google-com
+                order: a1
+              - id: github-com-10
+                order: a2
+              - id: github-com-11
+                order: a3
+              - id: www-google-com-2
+                order: a4
+              - id: niallcblogs-blogspot-com
+                order: a5
+              - id: github-com-12
+                order: a6
+              - id: idcs-6c3429f587154e8d93fcc61303c9faa4-identity-o
+                order: a7
+              - id: console-firebase-google-com-2
+                order: a8
+              - id: firebase-google-com
+                order: a9
+              - id: firebase-google-com-2
+                order: aA
+              - id: thenodapp-youtrack-cloud
+                order: aB
+              - id: github-com-13
+                order: aC
+        top: []
+        bottom: []
+    internalTools:
+      pomodoro:
+        mode: pomodoro
+        splitId: classic
+        phase: work
+        running: false
+        endsAt: null
+        chimeEnabled: false
+        activeTaskId: null
+        completedWorkSessions: 0
+        countdownMinutes: null
+      tasks: []
+      customFocusSplit: null
+    canvasWidgets:
+      clock: true
+      welcome: true
+      quote: true
+      nowPlaying: true
+      pomodoro: true
+      focusTasks: true
+  - id: nod
+    name: Nod
+    theme:
+      palette:
+        background: "#0c1a2e"
+        surface: "#152640"
+        text: "#d8e8f4"
+        accent: "#4a9fd4"
+      backgroundUrl: https://images.unsplash.com/photo-1505142468610-359e7f316be0?w=1920
+      borderRadius: 20
+      widgets:
+        clock:
+          zone: upper-center
+          order: 0
+          text: "#f0f8ff"
+          textMuted: "#9cb8d4"
+          textShadow: 0 2px 14px rgba(0, 0, 0, 0.55)
+        welcome:
+          zone: center
+          order: 0
+          text: "#ffffff"
+          textMuted: "#a8c4dc"
+          textShadow: 0 2px 22px rgba(0, 0, 0, 0.6)
+        quote:
+          zone: center
+          order: 1
+          text: "#d8e8f4"
+          textMuted: "#88aac8"
+          textShadow: 0 2px 16px rgba(0, 0, 0, 0.5)
+        nowPlaying:
+          zone: bottom-center
+          order: 0
+          text: "#e8f4fc"
+          textMuted: "#98b8d0"
+          textShadow: 0 1px 12px rgba(0, 0, 0, 0.5)
+        pomodoro:
+          zone: upper-center
+          order: 1
+          text: "#ffffff"
+          textMuted: "#9cb8d4"
+          textShadow: 0 2px 18px rgba(0, 0, 0, 0.55)
+        focusTasks:
+          zone: lower-right
+          order: 0
+          text: "#d8e8f4"
+          textMuted: "#88aac8"
+          textShadow: 0 1px 14px rgba(0, 0, 0, 0.45)
+      appliedPresetId: ocean
+      appliedThemePresetId: ocean
+      appliedLayoutPresetId: default
+    placements:
+      edgeGroups:
+        left:
+          - id: firebase
+            name: Firebase
+            order: a0
+            linkIds:
+              - id: console-cloud-google-com-2
+                order: a0
+              - id: console-firebase-google-com-3
+                order: a1
+              - id: console-firebase-google-com-4
+                order: a2
+              - id: console-firebase-google-com-5
+                order: a3
+              - id: console-cloud-google-com-3
+                order: a4
+              - id: console-firebase-google-com-6
+                order: a5
+              - id: console-firebase-google-com-7
+                order: a6
+              - id: console-cloud-google-com-4
+                order: a7
+              - id: console-firebase-google-com-8
+                order: a8
+              - id: console-cloud-google-com-5
+                order: a9
+              - id: console-firebase-google-com-9
+                order: aA
+              - id: console-cloud-google-com-6
+                order: aB
+              - id: console-firebase-google-com-10
+                order: aC
+              - id: console-firebase-google-com-11
+                order: aD
+              - id: console-firebase-google-com-12
+                order: aE
+              - id: console-cloud-google-com-7
+                order: aF
+              - id: console-firebase-google-com-13
+                order: aG
+          - id: pull-requests
+            name: Pull Requests
+            order: a1
+            linkIds:
+              - id: github-com-14
+                order: a0
+          - id: get-multiple-users
+            name: Get Multiple Users
+            order: a2
+            linkIds:
+              - id: github-com-15
+                order: a0
+          - id: loyalty-platform-dev-firestore-data
+            name: loyalty-platform-dev Firestore Data
+            order: a3
+            linkIds:
+              - id: console-firebase-google-com-14
+                order: a0
+          - id: docs
+            name: Docs
+            order: a4
+            linkIds:
+              - id: playwright-dev
+                order: a0
+          - id: loyalty-platform-pull-request-122
+            name: Loyalty Platform Pull Request 122
+            order: a5
+            linkIds:
+              - id: github-com-16
+                order: a0
+          - id: production-trpc-panel
+            name: Production tRPC.panel()
+            order: a6
+            linkIds:
+              - id: nod-api-5if3oer4sq-uc-a-run-app
+                order: a0
+          - id: nod-staging-cloud-firestore
+            name: Nod Staging Cloud Firestore
+            order: a7
+            linkIds:
+              - id: console-firebase-google-com-15
+                order: a0
+          - id: cron-job-org-console
+            name: cron-job.org Console
+            order: a8
+            linkIds:
+              - id: console-cron-job-org
+                order: a0
+          - id: nod-staging-cloud-firestore
+            name: Nod Staging Cloud Firestore
+            order: a9
+            linkIds:
+              - id: console-firebase-google-com-16
+                order: a0
+          - id: cron-job-org-console
+            name: cron-job.org Console
+            order: aA
+            linkIds:
+              - id: console-cron-job-org-2
+                order: a0
+          - id: loyalty-platform-cloud-firestore
+            name: Loyalty Platform – Cloud Firestore
+            order: aB
+            linkIds:
+              - id: console-firebase-google-com-17
+                order: a0
+          - id: redis-cloud-console
+            name: Redis Cloud Console
+            order: aC
+            linkIds:
+              - id: cloud-redis-io
+                order: a0
+          - id: shithub
+            name: Shithub
+            order: aD
+            linkIds:
+              - id: github-com-17
+                order: a0
+              - id: github-com-18
+                order: a1
+              - id: github-com-19
+                order: a2
+              - id: github-com-20
+                order: a3
+          - id: zod-playground
+            name: Zod Playground
+            order: aE
+            linkIds:
+              - id: zod-playground-vercel-app
+                order: a0
+          - id: music
+            name: Music
+            order: aF
+            linkIds:
+              - id: www-abc-net-au-2
+                order: a0
+              - id: techno-fm-2
+                order: a1
+              - id: lofimusic-app-2
+                order: a2
+        top: []
+        bottom: []
+    internalTools:
+      pomodoro:
+        mode: pomodoro
+        splitId: classic
+        phase: work
+        running: false
+        endsAt: null
+        chimeEnabled: false
+        activeTaskId: null
+        completedWorkSessions: 0
+        countdownMinutes: null
+      tasks: []
+      customFocusSplit: null
+    canvasWidgets:
+      clock: true
+      welcome: true
+      quote: true
+      nowPlaying: true
+      pomodoro: true
+      focusTasks: true
+  - id: encryptsim
+    name: encryptSIM
+    theme:
+      palette:
+        background: "#1a2e1f"
+        surface: "#243828"
+        text: "#e8f0e4"
+        accent: "#6b9b6e"
+      backgroundUrl: https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1920
+      borderRadius: 20
+      widgets:
+        clock:
+          zone: upper-center
+          order: 0
+          text: "#f5faf2"
+          textMuted: "#b8cdb0"
+          textShadow: 0 2px 12px rgba(0, 0, 0, 0.5)
+        welcome:
+          zone: center
+          order: 0
+          text: "#ffffff"
+          textMuted: "#c5d8bc"
+          textShadow: 0 2px 20px rgba(0, 0, 0, 0.55)
+        quote:
+          zone: center
+          order: 1
+          text: "#e8f0e4"
+          textMuted: "#a8bf9e"
+          textShadow: 0 2px 14px rgba(0, 0, 0, 0.45)
+        nowPlaying:
+          zone: bottom-center
+          order: 0
+          text: "#f0f6ec"
+          textMuted: "#b0c4a6"
+          textShadow: 0 1px 10px rgba(0, 0, 0, 0.5)
+        pomodoro:
+          zone: lower-left
+          order: 0
+          text: "#ffffff"
+          textMuted: "#b8cdb0"
+          textShadow: 0 2px 16px rgba(0, 0, 0, 0.5)
+        focusTasks:
+          zone: lower-right
+          order: 0
+          text: "#e8f0e4"
+          textMuted: "#a8bf9e"
+          textShadow: 0 1px 12px rgba(0, 0, 0, 0.45)
+      appliedPresetId: forest
+      appliedThemePresetId: forest
+      appliedLayoutPresetId: default
+    placements:
+      edgeGroups:
+        left:
+          - id: sprints-knowledge-base
+            name: Sprints | Knowledge Base
+            order: a0
+            linkIds:
+              - id: onyxmobile-youtrack-cloud
+                order: a0
+          - id: encryptsim-database-data-firebase-console
+            name: encryptsim - Database - Data - Firebase console
+            order: a1
+            linkIds:
+              - id: console-firebase-google-com-18
+                order: a0
+          - id: cloud-run-overview
+            name: Cloud Run Overview
+            order: a2
+            linkIds:
+              - id: console-cloud-google-com-8
+                order: a0
+          - id: esim-management
+            name: eSIM Management
+            order: a3
+            linkIds:
+              - id: console-cloud-google-com-9
+                order: a0
+          - id: status-board-esim-development
+            name: Status Board - Esim Development
+            order: a4
+            linkIds:
+              - id: github-com-21
+                order: a0
+          - id: encryptsim-backend
+            name: encryptSIM Backend
+            order: a5
+            linkIds:
+              - id: github-com-22
+                order: a0
+          - id: encryptsim-mobile-app
+            name: encryptSIM Mobile App
+            order: a6
+            linkIds:
+              - id: github-com-23
+                order: a0
+          - id: airalo-plugin-settings
+            name: Airalo Plugin Settings
+            order: a7
+            linkIds:
+              - id: app-encryptsim-com
+                order: a0
+          - id: sprint-1-scrum-board
+            name: Sprint 1 – Scrum Board
+            order: a8
+            linkIds:
+              - id: onyxmobile-youtrack-cloud-2
+                order: a0
+          - id: onyxmobile-youtrack-cloud-articles-onyx-a-3-spri
+            name: onyxmobile.youtrack.cloud/articles/ONYX-A-3/Sprints
+            order: a9
+            linkIds:
+              - id: onyxmobile-youtrack-cloud-3
+                order: a0
+          - id: welcome-to-onyx
+            name: Welcome to Onyx
+            order: aA
+            linkIds:
+              - id: onyxmobile-io
+                order: a0
+          - id: encrypsim-dev-logs
+            name: encrypsim-dev Logs
+            order: aB
+            linkIds:
+              - id: console-cloud-google-com-10
+                order: a0
+          - id: project-members
+            name: Project Members
+            order: aC
+            linkIds:
+              - id: app-infisical-com
+                order: a0
+          - id: encrypsim-dev-overview
+            name: encrypsim-dev - Overview
+            order: aD
+            linkIds:
+              - id: console-firebase-google-com-19
+                order: a0
+          - id: package-generator
+            name: Package Generator
+            order: aE
+            linkIds:
+              - id: www-mockaroo-com
+                order: a0
+          - id: sign-in-to-airalo-partner-platform
+            name: Sign in to Airalo Partner Platform
+            order: aF
+            linkIds:
+              - id: app-partners-airalo-com
+                order: a0
+          - id: airalo-partner-api-documentation
+            name: Airalo Partner API Documentation
+            order: aG
+            linkIds:
+              - id: partners-doc-airalo-com
+                order: a0
+          - id: resource-monitoring
+            name: Resource Monitoring
+            order: aH
+            linkIds:
+              - id: console-cloud-google-com-11
+                order: a0
+          - id: zen-tabs
+            name: Zen tabs
+            icon: 🧘
+            order: aI
+            linkIds:
+              - id: www-google-com-3
+                order: a0
+              - id: firebase-google-com-3
+                order: a1
+              - id: console-firebase-google-com-20
+                order: a2
+              - id: console-firebase-google-com-21
+                order: a3
+              - id: console-cloud-google-com-12
+                order: a4
+              - id: console-cloud-google-com-13
+                order: a5
+              - id: console-cloud-google-com-14
+                order: a6
+        top: []
+        bottom: []
+    internalTools:
+      pomodoro:
+        mode: pomodoro
+        splitId: classic
+        phase: work
+        running: false
+        endsAt: null
+        chimeEnabled: false
+        activeTaskId: null
+        completedWorkSessions: 0
+        countdownMinutes: null
+      tasks: []
+      customFocusSplit: null
+    canvasWidgets:
+      clock: true
+      welcome: true
+      quote: true
+      nowPlaying: true
+      pomodoro: true
+      focusTasks: true
+  - id: evolutioned
+    name: evolutioned
+    theme:
+      palette:
+        background: "#2a1810"
+        surface: "#3d2418"
+        text: "#fce8d8"
+        accent: "#e87c4a"
+      backgroundUrl: https://images.unsplash.com/photo-1495616811223-4d98c6e9c869?w=1920
+      borderRadius: 20
+      widgets:
+        clock:
+          zone: upper-center
+          order: 0
+          text: "#fff8f0"
+          textMuted: "#e8c4a8"
+          textShadow: 0 2px 14px rgba(0, 0, 0, 0.6)
+        welcome:
+          zone: center
+          order: 0
+          text: "#ffffff"
+          textMuted: "#f0c9a8"
+          textShadow: 0 2px 22px rgba(0, 0, 0, 0.65)
+        quote:
+          zone: center
+          order: 1
+          text: "#fce8d8"
+          textMuted: "#d4a888"
+          textShadow: 0 2px 16px rgba(0, 0, 0, 0.55)
+        nowPlaying:
+          zone: bottom-center
+          order: 0
+          text: "#fff4e8"
+          textMuted: "#e0b898"
+          textShadow: 0 1px 12px rgba(0, 0, 0, 0.55)
+        pomodoro:
+          zone: lower-left
+          order: 0
+          text: "#ffffff"
+          textMuted: "#e8c4a8"
+          textShadow: 0 2px 18px rgba(0, 0, 0, 0.6)
+        focusTasks:
+          zone: lower-right
+          order: 0
+          text: "#fce8d8"
+          textMuted: "#d4a888"
+          textShadow: 0 1px 14px rgba(0, 0, 0, 0.5)
+      appliedPresetId: sunset
+      appliedThemePresetId: sunset
+      appliedLayoutPresetId: default
+    placements:
+      edgeGroups:
+        left:
+          - id: evolutioned-organisation
+            name: Evolutioned Organisation
+            order: a0
+            linkIds:
+              - id: github-com-24
+                order: a0
+          - id: tasks-aimbient
+            name: Tasks · AImbient
+            order: a1
+            linkIds:
+              - id: github-com-25
+                order: a0
+          - id: aimby-canary-microsoft-azure
+            name: aimby-canary - Microsoft Azure
+            order: a2
+            linkIds:
+              - id: portal-azure-com
+                order: a0
+          - id: ollama-pipeline
+            name: Ollama Pipeline
+            order: a3
+            linkIds:
+              - id: github-com-26
+                order: a0
+          - id: aimbient-wiki
+            name: AIMbient Wiki
+            order: a4
+            linkIds:
+              - id: github-com-27
+                order: a0
+          - id: my-dashboard-azure
+            name: My Dashboard - Azure
+            order: a5
+            linkIds:
+              - id: portal-azure-com-2
+                order: a0
+          - id: hello-from-developer
+            name: Hello from Developer
+            order: a6
+            linkIds:
+              - id: devs-aimby-ai
+                order: a0
+          - id: neo4j-aura
+            name: Neo4j Aura
+            order: a7
+            linkIds:
+              - id: console-neo4j-io
+                order: a0
+          - id: aimbient
+            name: AIMbient
+            order: a8
+            linkIds:
+              - id: github-com-28
+                order: a0
+          - id: aimby-workflows
+            name: aimby-workflows
+            order: a9
+            linkIds:
+              - id: github-com-29
+                order: a0
+          - id: azure-ai-studio
+            name: Azure AI Studio
+            order: aA
+            linkIds:
+              - id: ai-azure-com
+                order: a0
+          - id: aimby-sdk
+            name: Aimby SDK
+            order: aB
+            linkIds:
+              - id: github-com-30
+                order: a0
+          - id: aimby-developer-documentation
+            name: AIMBY Developer Documentation
+            order: aC
+            linkIds:
+              - id: github-com-31
+                order: a0
+          - id: features-aimbient
+            name: Features · AImbient
+            order: aD
+            linkIds:
+              - id: github-com-32
+                order: a0
+          - id: aimbient
+            name: Aimbient
+            order: aE
+            linkIds:
+              - id: app-openwebui-kindtree-5ff5d927-australiaeast-az
+                order: a0
+              - id: portal-azure-com-3
+                order: a1
+              - id: app-openwebui-agreeabletree-f47bd09d-australiaea
+                order: a2
+              - id: app-pipelines-agreeabletree-f47bd09d-australiaea
+                order: a3
+              - id: aimby-api-agreeabletree-f47bd09d-australiaeast-a
+                order: a4
+              - id: portal-azure-com-4
+                order: a5
+              - id: portal-azure-com-5
+                order: a6
+              - id: portal-azure-com-6
+                order: a7
+          - id: project-members
+            name: Project Members
+            order: aF
+            linkIds:
+              - id: app-infisical-com-2
+                order: a0
+          - id: open-webui
+            name: Open WebUI
+            order: aG
+            linkIds:
+              - id: github-com-33
+                order: a0
+          - id: open-webui
+            name: Open WebUI
+            order: aH
+            linkIds:
+              - id: docs-openwebui-com
+                order: a0
+        top: []
+        bottom: []
+    internalTools:
+      pomodoro:
+        mode: pomodoro
+        splitId: classic
+        phase: work
+        running: false
+        endsAt: null
+        chimeEnabled: false
+        activeTaskId: null
+        completedWorkSessions: 0
+        countdownMinutes: null
+      tasks: []
+      customFocusSplit: null
+    canvasWidgets:
+      clock: true
+      welcome: true
+      quote: true
+      nowPlaying: true
+      pomodoro: true
+      focusTasks: true
+shortcuts:
+  focusCommandBar: Meta+Shift+k
+  cycleWorkspace: Control+Tab
+focusRadio:
+  stations:
+    - id: dd1df589-5872-4caf-90e7-8e50a90982fd
+      label: Groove Salad
+      url: https://ice5.somafm.com/groovesalad-128-mp3
+      kind: stream
+      orderKey: a0
+      imageUrl: https://somafm.com/logos/256/groovesalad256.png
+      description: A nicely chilled plate of ambient/downtempo beats and grooves.
+      favorite: true
+    - id: e7ab507a-a250-4336-857b-db3f7c415d76
+      label: Fluid
+      url: https://ice5.somafm.com/fluid-128-mp3
+      kind: stream
+      orderKey: a1
+      imageUrl: https://somafm.com/logos/256/fluid256.jpg
+      description: Instrumental hiphop, future soul and liquid trap.
+      favorite: true
+    - id: 77f0319c-671d-4d21-a1bf-8d00c0aa9632
+      label: Drone Zone
+      url: https://ice5.somafm.com/dronezone-128-mp3
+      kind: stream
+      orderKey: a2
+      imageUrl: https://somafm.com/logos/256/dronezone256.png
+      description: Atmospheric textures with minimal beats.
+      favorite: true
+    - id: 64902af4-31b0-41bb-876a-ce8bbc605ba8
+      label: Techno.FM
+      url: https://stream.techno.fm/radio1.mp3
+      kind: stream
+      orderKey: a3
+      description: Techno.FM radio stream.
+      favorite: true
+    - id: 9bc88558-8aa5-49fa-bdc8-3e811b6894ac
+      label: synthwave radio
+      url: https://www.youtube.com/watch?v=4xDzrJKXOOY
+      kind: youtube
+      orderKey: a4
+      favorite: true
+    - id: 64055a84-8458-4700-af78-1f17ab1b62c4
+      label: lofi hip hop radio
+      url: https://www.youtube.com/watch?v=X4VbdwhkE10
+      kind: youtube
+      orderKey: a5
+      favorite: true
+    - id: 2e0de2df-f5ef-4d87-9c95-ad282eb905aa
+      label: Art of Minimal Techno
+      url: https://www.youtube.com/watch?v=UYOb37KRFqk
+      kind: youtube
+      orderKey: a6
+      favorite: true
+    - id: 09f46185-0513-4cf0-b522-b2fe323ae033
+      label: Deep Focus Music
+      url: https://www.youtube.com/watch?v=LhMyAYil3N8&list=RDLhMyAYil3N8&start_radio=1
+      kind: youtube
+      orderKey: a7
+      favorite: true
+  playback:
+    stationId: null
+    volume: 0.85
+    muted: false
+    playing: false
+activeWorkspaceId: home
